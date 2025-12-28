@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import '@/App.css';
 import LandingPage from '@/pages/LandingPage';
 import Dashboard from '@/pages/Dashboard';
-import GuidePages from '@/pages/GuidePage';
+import GuidePage from '@/pages/GuidePage';
 import Calculator from '@/pages/Calculator';
 import LocationFinder from '@/pages/LocationFinder';
 import Chatbot from '@/pages/Chatbot';
