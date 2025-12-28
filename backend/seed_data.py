@@ -688,33 +688,41 @@ def get_comprehensive_prayers():
         {
             "id": str(uuid.uuid4()),
             "title": "Doa Untuk Si Mati (Lelaki)",
-            "arabic_text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ",
-            "transliteration": "Allahummaghfir lahu warhamhu wa 'afihi wa'fu 'anhu wa akrim nuzulahu wa wassi' mudkhalahu waghsilhu bil-ma'i wath-thalji wal-barad wa naqqihi minal-khataya kama naqqaitas-tsawbal-abyada minad-danas",
-            "translation": "Ya Allah, ampunilah dia, rahmatilah dia, sihatkanlah dia, maafkanlah dia, muliakanlah tempatnya, lapangkanlah kuburnya, dan mandikanlah dia dengan air, salji dan embun, dan bersihkanlah dia dari kesalahan-kesalahan sebagaimana Engkau bersihkan pakaian putih dari kotoran.",
+            "arabic_text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ",
+            "transliteration": "Allahummaghfir lahu warhamhu wa 'afihi wa'fu 'anhu wa akrim nuzulahu wa wassi' mudkhalahu waghsilhu bil-ma'i wath-thalji wal-barad wa naqqihi minal-khataya kama naqqaitas-tsawbal-abyada minad-danas wa abdilhu daran khairan min darihi wa ahlan khairan min ahlihi wa zawjan khairan min zawjihi wa adkhilhul-jannata wa a'idh-hu min 'adzabil-qabri wa 'adzabin-nar",
+            "translation": "Ya Allah, ampunilah dia, rahmatilah dia, sihatkanlah dia, maafkanlah dia, muliakanlah tempatnya, lapangkanlah kuburnya, mandikanlah dia dengan air, salji dan embun, bersihkanlah dia dari kesalahan sebagaimana Engkau bersihkan pakaian putih dari kotoran, gantikanlah untuknya rumah yang lebih baik dari rumahnya, keluarga yang lebih baik dari keluarganya, pasangan yang lebih baik dari pasangannya, masukkan dia ke dalam syurga dan lindungilah dia dari azab kubur dan azab neraka.",
             "category": "jenazah"
         },
         {
             "id": str(uuid.uuid4()),
             "title": "Doa Untuk Si Mati (Perempuan)",
-            "arabic_text": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا وَأَكْرِمْ نُزُلَهَا وَوَسِّعْ مُدْخَلَهَا وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
-            "transliteration": "Allahummaghfir laha warhamha wa 'afiha wa'fu 'anha wa akrim nuzulaha wa wassi' mudkhalaha waghsilha bil-ma'i wath-thalji wal-barad",
-            "translation": "Ya Allah, ampunilah dia, rahmatilah dia, sihatkanlah dia, maafkanlah dia, muliakanlah tempatnya, lapangkanlah kuburnya, dan mandikanlah dia dengan air, salji dan embun.",
+            "arabic_text": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا وَأَكْرِمْ نُزُلَهَا وَوَسِّعْ مُدْخَلَهَا وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ",
+            "transliteration": "Allahummaghfir laha warhamha wa 'afiha wa'fu 'anha wa akrim nuzulaha wa wassi' mudkhalaha waghsilha bil-ma'i wath-thalji wal-barad wa naqqiha minal-khataya kama naqqaitas-tsawbal-abyada minad-danas",
+            "translation": "Ya Allah, ampunilah dia, rahmatilah dia, sihatkanlah dia, maafkanlah dia, muliakanlah tempatnya, lapangkanlah kuburnya, mandikanlah dia dengan air, salji dan embun, bersihkanlah dia dari kesalahan sebagaimana Engkau bersihkan pakaian putih dari kotoran.",
             "category": "jenazah"
         },
         {
             "id": str(uuid.uuid4()),
             "title": "Doa Untuk Kanak-Kanak Yang Meninggal",
-            "arabic_text": "اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ وَشَفِيعًا مُجَابًا، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا وَأَعْظِمْ بِهِ أُجُورَهُمَا",
-            "transliteration": "Allahummaj'alhu faratan wa dzukhran li walidayhi wa syafi'an mujaba, Allahumma tsaqqil bihi mawaziinahuma wa a'zhim bihi ujurahuma",
-            "translation": "Ya Allah, jadikanlah dia pendahulu dan simpanan bagi kedua ibu bapanya, dan pemberi syafaat yang diterima. Ya Allah, beratkan dengan sebabnya timbangan kebaikan mereka dan besarkanlah dengan sebabnya pahala mereka.",
+            "arabic_text": "اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ وَشَفِيعًا مُجَابًا، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا وَأَعْظِمْ بِهِ أُجُورَهُمَا وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ",
+            "transliteration": "Allahummaj'alhu faratan wa dzukhran li walidayhi wa syafi'an mujaba, Allahumma tsaqqil bihi mawaziinahuma wa a'zhim bihi ujurahuma wa alhiqhu bi shalihil-mu'minin waj'alhu fi kafalati Ibrahima wa qihi birahmatika 'adzabal-jahim",
+            "translation": "Ya Allah, jadikanlah dia pendahulu dan simpanan bagi kedua ibu bapanya, pemberi syafaat yang diterima. Ya Allah, beratkan dengan sebabnya timbangan kebaikan mereka, besarkan dengan sebabnya pahala mereka, pertemukan dia dengan orang-orang mukmin yang soleh, jadikan dia dalam jagaan Nabi Ibrahim, dan lindungilah dia dengan rahmat-Mu dari azab neraka.",
+            "category": "jenazah"
+        },
+        {
+            "id": str(uuid.uuid4()),
+            "title": "Doa Selepas Solat Jenazah",
+            "arabic_text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ وَلَا تَفْتِنَّا بَعْدَهُ",
+            "transliteration": "Allahummaghfir lihayyin a wa mayyitina wa syahidina wa gha'ibina wa saghirina wa kabirina wa dzakarina wa untsana, Allahumma man ahyaitahu minna fa ahyihi 'alal-islam wa man tawaffaitahu minna fatawaffahu 'alal-iman, Allahumma la tahrimna ajrahu wa la taftinna ba'dahu",
+            "translation": "Ya Allah, ampunilah orang yang hidup dan yang mati di kalangan kami, yang hadir dan yang tidak hadir, yang kecil dan yang besar, lelaki dan perempuan kami. Ya Allah, sesiapa yang Engkau hidupkan di kalangan kami maka hidupkanlah dia di atas Islam, dan sesiapa yang Engkau wafatkan di kalangan kami maka wafatkanlah dia di atas iman. Ya Allah, janganlah Engkau haramkan kami dari pahalanya dan jangan Engkau fitnah kami selepasnya.",
             "category": "jenazah"
         },
         {
             "id": str(uuid.uuid4()),
             "title": "Doa Ziarah Kubur",
-            "arabic_text": "السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، نَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
-            "transliteration": "Assalamu 'alaikum dara qaumin mu'minin, wa inna in sya'Allahu bikum lahiqun, nas-alullaha lana wa lakumul 'afiyah",
-            "translation": "Salam sejahtera ke atas kamu penghuni kubur dari kalangan orang-orang mukmin. Dan sesungguhnya kami insya Allah akan menyusul kamu. Kami mohon kepada Allah keselamatan untuk kami dan untuk kamu.",
+            "arabic_text": "السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، نَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ، يَرْحَمُ اللَّهُ الْمُسْتَقْدِمِينَ مِنَّا وَالْمُسْتَأْخِرِينَ",
+            "transliteration": "Assalamu 'alaikum dara qaumin mu'minin, wa inna in sya'Allahu bikum lahiqun, nas-alullaha lana wa lakumul 'afiyah, yarhamullahul-mustaqdimina minna wal-musta'khirin",
+            "translation": "Salam sejahtera ke atas kamu penghuni kubur dari kalangan orang-orang mukmin. Sesungguhnya kami insya Allah akan menyusul kamu. Kami mohon kepada Allah keselamatan untuk kami dan untuk kamu. Semoga Allah merahmati orang-orang yang terdahulu dan yang terkemudian di kalangan kami.",
             "category": "ziarah"
         },
         {
@@ -727,10 +735,18 @@ def get_comprehensive_prayers():
         },
         {
             "id": str(uuid.uuid4()),
-            "title": "Doa Selepas Solat Jenazah",
-            "arabic_text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ",
-            "transliteration": "Allahummaghfir lihayyin a wa mayyitina wa syahidina wa gha'ibina wa saghirina wa kabirina wa dzakarina wa untsana, Allahumma man ahyaitahu minna fa ahyihi 'alal-islam wa man tawaffaitahu minna fatawaffahu 'alal-iman",
-            "translation": "Ya Allah, ampunilah orang yang hidup dan yang mati di kalangan kami, yang hadir dan yang tidak hadir, yang kecil dan yang besar, lelaki dan perempuan kami. Ya Allah, sesiapa yang Engkau hidupkan di kalangan kami maka hidupkanlah dia di atas Islam, dan sesiapa yang Engkau wafatkan di kalangan kami maka wafatkanlah dia di atas iman.",
+            "title": "Bacaan Talqin Lengkap Ketika Pengebumian",
+            "arabic_text": "يَا عَبْدَ اللهِ ابْنَ أَمَةِ اللهِ، يَا فُلَانُ ابْنَ فُلَانَةَ، اُذْكُرِ الْعَهْدَ الَّذِي خَرَجْتَ عَلَيْهِ مِنَ الدُّنْيَا: شَهَادَةَ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ. وَأَنَّكَ رَضِيتَ بِاللهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا، وَبِالْقُرْآنِ إِمَامًا، وَبِالْكَعْبَةِ قِبْلَةً، وَبِالْمُؤْمِنِينَ إِخْوَانًا. اللَّهُمَّ ثَبِّتْهُ بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ",
+            "transliteration": "Ya 'Abdallahi ibna amatillah, ya fulanu ibna fulanah, udzkuril-'ahda-lladzi kharajta 'alayhi minad-dunya: syahadatu an la ilaha illallahu wa anna Muhammadan Rasulullah, wa annal-jannata haqqun, wa annan-nara haqqun, wa annal-ba'tsa haqqun, wa annas-sa'ata atiyatun la rayba fiha, wa annallaha yab'atsu man fil-qubur. Wa annaka radhita billahi rabban, wa bil-Islami dinan, wa bi Muhammadin shallallahu 'alayhi wa sallama nabiyyan, wa bil-Qur'ani imaman, wa bil-Ka'bati qiblatan, wa bil-mu'minina ikhwanan. Allahumma tsabbithu bil-qawlits-tsabiti fil-hayatid-dunya wa fil-akhirah",
+            "translation": "Wahai hamba Allah anak hamba Allah, wahai fulan anak si fulanah, ingatlah perjanjian yang kamu keluar (mati) dari dunia: Syahadat bahawa tiada tuhan melainkan Allah dan bahawasanya Muhammad itu Rasulullah, dan bahawa syurga itu benar, dan neraka itu benar, dan hari berbangkit itu benar, dan hari kiamat itu datang tidak ada keraguan padanya, dan sesungguhnya Allah membangkitkan orang-orang yang di dalam kubur. Dan sesungguhnya kamu redha dengan Allah sebagai Tuhan, dengan Islam sebagai agama, dengan Muhammad shallallahu 'alayhi wasallam sebagai Nabi, dengan Al-Quran sebagai imam, dengan Kaabah sebagai kiblat, dan dengan orang-orang mukmin sebagai saudara. Ya Allah, tetapkanlah dia dengan perkataan yang tetap di dunia dan di akhirat.",
+            "category": "jenazah"
+        },
+        {
+            "id": str(uuid.uuid4()),
+            "title": "Doa Ketika Menutup Kubur Dengan Tanah",
+            "arabic_text": "بِسْمِ اللهِ وَعَلَى مِلَّةِ رَسُولِ اللهِ، مِنْهَا خَلَقْنَاكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَى",
+            "transliteration": "Bismillahi wa 'ala millati Rasulillah, minha khalaqnakum wa fiha nu'idukum wa minha nukhrijukum taratan ukhra",
+            "translation": "Dengan nama Allah dan di atas agama Rasulullah. Dari tanah kami ciptakan kamu, ke dalamnya kami kembalikan kamu, dan darinya kami keluarkan kamu sekali lagi.",
             "category": "jenazah"
         }
     ]
