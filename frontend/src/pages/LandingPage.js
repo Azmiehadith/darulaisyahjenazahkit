@@ -209,7 +209,14 @@ const LandingPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             {/* About */}
             <div>
-              <h3 className="text-white font-serif text-lg mb-4">JenazahkuSunnah</h3>
+              <div className="flex items-center gap-3 mb-4">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_janazahkit/artifacts/t96odd0e_image.png" 
+                  alt="Darul Aisyah Logo" 
+                  className="h-12 w-auto"
+                />
+                <h3 className="text-white font-serif text-lg">JenazahkuSunnah</h3>
+              </div>
               <p className="text-sm leading-relaxed">
                 Panduan lengkap pengurusan jenazah mengikut Al-Quran, Hadis, Ijmak Ulama & Qiyas dengan perbandingan 4 mazhab.
               </p>
