@@ -78,7 +78,7 @@ const LandingPage = () => {
           </motion.div>
 
           <h1 className="font-serif text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">
-            JenazahkuSunnah
+            Darul Aisyah Jenazah Kit
           </h1>
           <p className="text-lg md:text-xl text-emerald-100 mb-8 leading-relaxed">
             Panduan lengkap pengurusan jenazah mengikut Al-Quran dan Sunnah
