@@ -23,6 +23,7 @@ function App() {
           <Route path="/chat" element={<Chatbot />} />
           <Route path="/kiblat" element={<QiblaCompass />} />
           <Route path="/doa" element={<Prayers />} />
+          <Route path="/tentang" element={<About />} />
         </Routes>
       </BrowserRouter>
     </div>
