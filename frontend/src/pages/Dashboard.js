@@ -59,13 +59,23 @@ const Dashboard = () => {
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
+            className="flex items-center justify-between"
           >
-            <h1 className="font-serif text-3xl md:text-4xl font-bold mb-2">
-              Dashboard
-            </h1>
-            <p className="text-emerald-100">
-              Assalamualaikum, selamat datang kembali
-            </p>
+            <div className="flex items-center gap-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_janazahkit/artifacts/t96odd0e_image.png" 
+                alt="Darul Aisyah Logo" 
+                className="h-16 w-auto"
+              />
+              <div>
+                <h1 className="font-serif text-3xl md:text-4xl font-bold mb-2">
+                  Dashboard
+                </h1>
+                <p className="text-emerald-100">
+                  Assalamualaikum, selamat datang kembali
+                </p>
+              </div>
+            </div>
           </motion.div>
         </div>
       </div>
