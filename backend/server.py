@@ -118,7 +118,7 @@ class PrayerCreate(BaseModel):
 
 @api_router.get("/")
 async def root():
-    return {"message": "JenazahkuSunnah API", "version": "1.0.0"}
+    return {"message": "Darul Aisyah Jenazah Kit API", "version": "1.0.0"}
 
 # ========== PANDUAN JENAZAH ==========
 @api_router.get("/guides", response_model=List[Guide])
