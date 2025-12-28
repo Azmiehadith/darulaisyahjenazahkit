@@ -1,0 +1,162 @@
+{
+  "brand_identity": {
+    "name": "JenazahkuSunnah",
+    "ethos": "Nur & Sakinah (Light & Tranquility)",
+    "core_values": [
+      "Dignity (Kemuliaan)",
+      "Clarity (Jelas)",
+      "Compassion (Rahmah)",
+      "Sunnah-Compliant"
+    ],
+    "visual_metaphor": "The Modern Manuscript - blending the sanctity of traditional Islamic texts with the utility of Swiss design.",
+    "tone": "Respectful, Calming, Authoritative yet Gentle."
+  },
+  "design_system": {
+    "colors": {
+      "palette_name": "Earth & Eternity",
+      "primary": {
+        "DEFAULT": "#064E3B",
+        "foreground": "#ECFDF5",
+        "description": "Deep Emerald - Represents nature, paradise, and dignity. Use for primary actions and headers."
+      },
+      "secondary": {
+        "DEFAULT": "#D1FAE5",
+        "foreground": "#064E3B",
+        "description": "Soft Sage - For backgrounds, active states, and soft highlights."
+      },
+      "accent": {
+        "DEFAULT": "#D97706",
+        "foreground": "#FFFFFF",
+        "description": "Muted Gold - For spiritual highlights, icons, and callouts. NOT for main buttons."
+      },
+      "background": {
+        "light": "#F9FAFB",
+        "dark": "#022C22",
+        "paper": "#FDFBF7"
+      },
+      "text": {
+        "primary": "#111827",
+        "secondary": "#4B5563",
+        "muted": "#9CA3AF"
+      },
+      "status": {
+        "success": "#059669",
+        "warning": "#D97706",
+        "error": "#BE123C",
+        "info": "#1D4ED8"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "heading": "\"Ibarra Real Nova\", \"Playfair Display\", serif",
+        "body": "\"Plus Jakarta Sans\", \"Outfit\", sans-serif",
+        "arabic": "\"Amiri\", \"Scheherazade New\", serif"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-serif font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-serif font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-serif font-medium",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-16",
+      "section_gap": "gap-8 md:gap-16",
+      "element_gap": "gap-4"
+    },
+    "borders": {
+      "radius": {
+        "default": "rounded-xl",
+        "button": "rounded-full",
+        "card": "rounded-2xl"
+      },
+      "width": "border",
+      "color": "border-emerald-100/20"
+    },
+    "shadows": {
+      "soft": "shadow-[0_4px_20px_-2px_rgba(6,78,59,0.05)]",
+      "hover": "shadow-[0_10px_40px_-10px_rgba(6,78,59,0.1)]",
+      "glass": "backdrop-blur-md bg-white/70 dark:bg-emerald-950/70 border border-white/20"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft hover:shadow-hover transition-all duration-300 rounded-full px-8 py-6 font-medium",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-8 py-6 font-medium",
+      "ghost": "hover:bg-emerald-50 text-primary hover:text-primary-dark rounded-full px-6 py-4",
+      "icon": "p-3 rounded-full hover:bg-emerald-50 text-primary transition-colors"
+    },
+    "cards": {
+      "base": "bg-white dark:bg-emerald-900/20 border border-emerald-100/50 dark:border-emerald-800/50 rounded-2xl shadow-soft hover:shadow-hover transition-all duration-300",
+      "interactive": "cursor-pointer hover:-translate-y-1 hover:border-emerald-200 dark:hover:border-emerald-700"
+    },
+    "inputs": {
+      "base": "bg-gray-50 dark:bg-emerald-950/50 border-gray-200 dark:border-emerald-800 focus:ring-2 focus:ring-primary/20 focus:border-primary rounded-lg px-4 py-3 transition-all"
+    },
+    "navigation": {
+      "bottom_nav": "fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-emerald-950/90 backdrop-blur-lg border-t border-emerald-100/20 pb-safe pt-2 px-6 flex justify-around items-center z-50",
+      "header": "sticky top-0 z-40 w-full backdrop-blur-md bg-background/80 border-b border-border/40"
+    }
+  },
+  "layout_strategies": {
+    "mobile_first": "Always design for single-column layout first. Use 'hidden md:block' for desktop-only decorations.",
+    "bento_grid": "For dashboard views, use a bento grid layout (grid-cols-1 md:grid-cols-3 gap-4).",
+    "reading_mode": "For 'Panduan' and 'Doa' pages, use a centered single column max-w-2xl for optimal readability."
+  },
+  "visual_enhancers": {
+    "textures": {
+      "paper_grain": "Use a subtle SVG noise overlay on the main background to give a 'paper' feel. opacity-50 mix-blend-multiply.",
+      "islamic_pattern": "Use geometric patterns as section dividers or faint background watermarks (opacity-5)."
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px (light and elegant). Color: Primary or Accent."
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1759164316773-347b41b0e7d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxwZWFjZWZ1bCUyMG5hdHVyZSUyMGxhbmRzY2FwZSUyMGZvcmVzdCUyMG1pc3R8ZW58MHx8fHwxNzY2ODk4Njk5fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Misty forest landscape - use for Landing Page Hero background with overlay."
+      },
+      {
+        "category": "mosque_finder",
+        "url": "https://images.unsplash.com/photo-1714894690565-b4b9c14bec02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwbW9zcXVlJTIwYXJjaGl0ZWN0dXJlJTIwd2hpdGUlMjBhbmQlMjBncmVlbnxlbnwwfHx8fDE3NjY4OTg2OTV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Minimalist white building with arch - use for Mosque/Cemetery Finder card."
+      },
+      {
+        "category": "pattern_overlay",
+        "url": "https://images.unsplash.com/photo-1739477274806-ee6d24f3d8a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxpc2xhbWljJTIwZ2VvbWV0cmljJTIwcGF0dGVybiUyMHRleHR1cmUlMjBiYWNrZ3JvdW5kJTIwc3VidGxlfGVufDB8fHx8MTc2Njg5ODY5N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Geometric mosaic - use as a very subtle texture overlay (opacity 5-10%)."
+      }
+    ]
+  },
+  "motion": {
+    "micro_interactions": "All buttons must have active:scale-95. Cards must have hover:translate-y-1.",
+    "page_transition": "Fade in with slight upward slide (y-4 to y-0).",
+    "loading_state": "Do NOT use a spinner. Use a pulsing star/geometric shape (animate-pulse)."
+  },
+  "accessibility": {
+    "contrast": "Ensure text is always legible. Use 'text-shadow-sm' on text over images.",
+    "font_sizing": "Provide a text-size toggle for the 'Panduan' and 'Doa' pages.",
+    "reduced_motion": "Respect prefers-reduced-motion media query."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run 'npm install lucide-react framer-motion clsx tailwind-merge' first.",
+    "2. SETUP: Update tailwind.config.js with the colors and font families defined above.",
+    "3. FONTS: Import 'Ibarra Real Nova' and 'Plus Jakarta Sans' from Google Fonts in index.css.",
+    "4. COMPONENTS: Build the 'Card', 'Button', and 'Navigation' components first using the defined styles.",
+    "5. PAGES: Implement the Landing Page first, then the Dashboard.",
+    "6. DATA-TESTID: Add data-testid attributes to all interactive elements (e.g., data-testid='nav-home').",
+    "7. IMAGES: Use the provided Unsplash URLs. Do not use placeholders.",
+    "8. THEME: Default to Light mode, but ensure Dark mode variables are set in CSS."
+  ],
+  "universal_guidelines": [
+    "Avoid generic 'Bootstrap' looks. Use the custom padding and border radius defined.",
+    "Do not use gradients for text unless specified.",
+    "Ensure all Arabic text has 'dir=\"rtl\"' and a larger font size (text-xl minimum)."
+  ]
+}
