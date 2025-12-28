@@ -63,6 +63,20 @@ const LandingPage = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
+          {/* Logo */}
+          <motion.div 
+            className="mb-8 flex justify-center"
+            initial={{ scale: 0.8, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <img 
+              src="https://customer-assets.emergentagent.com/job_janazahkit/artifacts/t96odd0e_image.png" 
+              alt="Khairat Kematian Darul Aisyah Logo" 
+              className="h-32 md:h-40 w-auto drop-shadow-2xl"
+            />
+          </motion.div>
+
           <h1 className="font-serif text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">
             JenazahkuSunnah
           </h1>
