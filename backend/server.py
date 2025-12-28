@@ -393,7 +393,7 @@ async def seed_database():
                 "category": "memandikan",
                 "step_number": 3,
                 "content": "Letakkan jenazah di tempat yang suci. Tutup aurat. Basuh dengan air bersih bermula dari sebelah kanan. Mandikan ganjil (3x, 5x, atau 7x). Gunakan sabun atau daun bidara.",
-                "arabic_text": null,
+                "arabic_text": None,
                 "created_at": datetime.now(timezone.utc).isoformat()
             },
             {
@@ -402,7 +402,7 @@ async def seed_database():
                 "category": "mengafan",
                 "step_number": 4,
                 "content": "Gunakan kain kafan putih yang bersih. Untuk lelaki: 3 helai kain. Untuk perempuan: 5 helai kain. Ikat pada bahagian kepala dan kaki.",
-                "arabic_text": null,
+                "arabic_text": None,
                 "created_at": datetime.now(timezone.utc).isoformat()
             },
             {
