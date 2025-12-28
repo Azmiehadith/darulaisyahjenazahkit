@@ -1,0 +1,16 @@
+{
+  "short_name": "Darul Aisyah",
+  "name": "Darul Aisyah Jenazah Kit - Pengurusan Jenazah Islam",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#064E3B",
+  "background_color": "#F9FAFB",
+  "description": "Aplikasi Pengurusan Jenazah Islam lengkap dengan panduan, kalkulator waris, pencari lokasi, AI chatbot dan koleksi doa. Dibangunkan oleh Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah, Kota Kinabalu, Sabah."
+}
