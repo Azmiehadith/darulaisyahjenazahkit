@@ -358,17 +358,65 @@ async def create_prayer(prayer_input: PrayerCreate):
     return prayer
 
 # ========== SEED DATA ==========
-@api_router.post("/seed")
-async def seed_database():
-    """Seed database with initial data"""
+@api_router.post("/seed/comprehensive")
+async def seed_comprehensive_database():
+    """Seed database with comprehensive data including mazhab comparisons"""
     try:
         # Clear existing data
         await db.guides.delete_many({})
         await db.locations.delete_many({})
         await db.prayers.delete_many({})
         
-        # Seed guides
+        # Comprehensive guides with mazhab comparisons
         guides_data = [
+            # Sebelum Kematian
+            {
+                "id": str(uuid.uuid4()),
+                "title": "Tanda-Tanda Hampir Meninggal",
+                "category": "sebelum_kematian",
+                "step_number": 1,
+                "content": """Apabila seseorang menunjukkan tanda-tanda hampir meninggal dunia, ada beberapa perkara yang perlu dilakukan:
+
+1. TALQIN KALIMAH SYAHADAH
+   - Dekatkan telinga si sakit dan bacakan kalimah syahadah dengan lembut
+   - Jangan paksa atau suruh menyebut, cukup dengan membacakan
+   - Ulang beberapa kali dengan nada yang menenangkan
+   
+2. MEMUDAHKAN SI SAKIT
+   - Longgarkan pakaian yang ketat
+   - Hadapkan ke arah kiblat jika boleh (terlentang dengan kepala agak tinggi)
+   - Pastikan bilik sejuk dan bersih
+   
+3. BACAAN AL-QURAN
+   - Bacakan Surah Yasin dengan bacaan yang khusyuk
+   - Boleh juga Surah Ar-Ra'd
+   - Bacaan lain yang memudahkan rohnya keluar""",
+                "arabic_text": "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",
+                "translation": "Tiada tuhan melainkan Allah",
+                "dalil": """Hadis Rasulullah SAW: "Talqinkanlah kepada orang yang hampir mati kalimah La ilaha illallah" (HR. Muslim)
+
+Surah Yasin: Rasulullah SAW bersabda: "Bacakanlah Yasin kepada orang-orang yang hampir mati" (HR. Abu Daud & Ibn Majah)""",
+                "mazhab_comparison": [
+                    {
+                        "mazhab": "syafie",
+                        "pendapat": "Sunat mentalqinkan kepada si sakit dengan bacaan yang lembut. Tidak boleh memaksa atau menyuruh si sakit menyebut. Cukup dengan membacakan di sisinya."
+                    },
+                    {
+                        "mazhab": "hanafi",
+                        "pendapat": "Sunat mentalqinkan kalimah syahadah. Jika si sakit sudah menyebut sekali, tidak perlu diulang melainkan jika dia bercakap perkara lain selepas itu."
+                    },
+                    {
+                        "mazhab": "maliki",
+                        "pendapat": "Disunatkan mentalqinkan dengan syarat tidak menyusahkan si sakit. Jika talqin menyebabkan si sakit resah, maka ditinggalkan."
+                    },
+                    {
+                        "mazhab": "hanbali",
+                        "pendapat": "Wajib mentalqinkan kalimah syahadah kepada orang yang hampir mati jika dia mampu. Talqin dilakukan dengan cara yang lembut dan penuh kasih sayang."
+                    }
+                ],
+                "notes": "Talqin hendaklah dilakukan dengan penuh kasih sayang dan tidak memaksa. Tujuannya untuk mengingatkan si sakit kepada Allah SWT.",
+                "created_at": datetime.now(timezone.utc).isoformat()
+            },
             {
                 "id": str(uuid.uuid4()),
                 "title": "Apabila Seseorang Hampir Meninggal",
