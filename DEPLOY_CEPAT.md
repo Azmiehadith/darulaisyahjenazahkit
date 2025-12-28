@@ -16,14 +16,14 @@
 5. Simpan untuk nanti!
 
 ### 3. GITHUB (2 minit)
-1. Buat repo baru: "darulaisyahjenazahkit"
+1. Buat repo baru: "jenazahkusunnah"
 2. Push code:
 ```bash
 cd /app
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/USERNAME/darulaisyahjenazahkit.git
+git remote add origin https://github.com/USERNAME/jenazahkusunnah.git
 git push -u origin main
 ```
 
@@ -36,7 +36,7 @@ git push -u origin main
    - Start: uvicorn server:app --host 0.0.0.0 --port $PORT
 4. Environment Variables:
    - MONGO_URL (dari MongoDB)
-   - DB_NAME=darulaisyahjenazahkit
+   - DB_NAME=jenazahkusunnah
    - CORS_ORIGINS=*
    - EMERGENT_LLM_KEY=sk-emergent-2A0A52cD27495Bc03B
 5. Deploy!
@@ -68,6 +68,6 @@ git push
 
 ## ✅ SIAP!
 
-URL: https://darulaisyahjenazahkit.vercel.app
+URL: https://jenazahkusunnah.vercel.app
 
 Cuba buka di telefon Android sekarang!
