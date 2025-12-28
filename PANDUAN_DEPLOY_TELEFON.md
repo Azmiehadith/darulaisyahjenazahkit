@@ -98,7 +98,7 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
    - Klik "Create Repository"
 
 3. **Commit Changes:**
-   - Tulis message: "JenazahkuSunnah - Initial Release"
+   - Tulis message: "Darul Aisyah Jenazah Kit - Initial Release"
    - Klik "Commit to main"
 
 4. **Publish:**
@@ -217,7 +217,7 @@ https://jenazahkusunnah.vercel.app
 2. Pergi ke URL di atas
 3. SEKARANG BOLEH BUKA! 🎊
 4. Klik Menu (⋮) → "Add to Home screen"
-5. Icon JenazahkuSunnah akan ada di home screen!
+5. Icon Darul Aisyah Jenazah Kit akan ada di home screen!
 
 ---
 

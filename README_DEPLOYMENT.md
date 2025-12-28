@@ -89,7 +89,7 @@
    # Initialize git
    git init
    git add .
-   git commit -m "Initial commit - JenazahkuSunnah"
+   git commit -m "Initial commit - Darul Aisyah Jenazah Kit"
 
    # Link ke GitHub (ganti USERNAME dengan username GitHub anda)
    git remote add origin https://github.com/USERNAME/jenazahkusunnah.git
@@ -304,4 +304,4 @@ Jika ada masalah:
 ---
 
 **Semoga berjaya! 🚀**
-**Aplikasi JenazahkuSunnah akan accessible dari seluruh dunia!**
+**Aplikasi Darul Aisyah Jenazah Kit akan accessible dari seluruh dunia!**
