@@ -43,4 +43,7 @@ coverage/
 .pytest_cache/
 
 # Misc
-.emergent/
+.emergent/-e 
+# Environment files
+*.env
+*.env.*
