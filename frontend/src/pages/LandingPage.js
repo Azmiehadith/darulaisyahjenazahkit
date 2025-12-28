@@ -191,14 +191,52 @@ const LandingPage = () => {
 
       {/* Footer */}
       <footer className="bg-gray-900 text-gray-400 py-12 px-6">
-        <div className="max-w-7xl mx-auto text-center">
-          <p className="mb-2 text-white font-serif text-xl">JenazahkuSunnah</p>
-          <p className="text-sm">
-            Panduan jenazah mengikut sunnah • © 2025
-          </p>
-          <p className="text-xs mt-4">
-            Disclaimer: Panduan ini adalah rujukan am. Sila rujuk ulama untuk kes khusus.
-          </p>
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            {/* About */}
+            <div>
+              <h3 className="text-white font-serif text-lg mb-4">JenazahkuSunnah</h3>
+              <p className="text-sm leading-relaxed">
+                Panduan lengkap pengurusan jenazah mengikut Al-Quran, Hadis, Ijmak Ulama & Qiyas dengan perbandingan 4 mazhab.
+              </p>
+            </div>
+
+            {/* Developer Info */}
+            <div>
+              <h3 className="text-white font-semibold text-sm mb-4">Dibangunkan Oleh</h3>
+              <div className="text-sm space-y-2">
+                <p className="text-emerald-400 font-semibold">Encik Azmi Hadith</p>
+                <p>Pengerusi Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah</p>
+              </div>
+            </div>
+
+            {/* Contact */}
+            <div>
+              <h3 className="text-white font-semibold text-sm mb-4">Hubungi Kami</h3>
+              <div className="text-sm space-y-2">
+                <p>No 07 Kampung Tanjung Aru Lama</p>
+                <p>88100 Kota Kinabalu, Sabah</p>
+                <p className="pt-2">
+                  <a href="tel:0109351415" className="text-emerald-400 hover:text-emerald-300">
+                    010-935 1415
+                  </a>
+                  {' / '}
+                  <a href="tel:0149111415" className="text-emerald-400 hover:text-emerald-300">
+                    014-911 1415
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-gray-800 pt-6 text-center">
+            <p className="text-sm">
+              © 2025 Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah. All rights reserved.
+            </p>
+            <p className="text-xs mt-3">
+              <strong>Disclaimer:</strong> Panduan ini adalah rujukan am. Untuk kes khusus atau kompleks, sila rujuk ulama atau mufti tempatan.
+            </p>
+          </div>
         </div>
       </footer>
     </div>
