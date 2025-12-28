@@ -14,11 +14,19 @@ const About = () => {
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
+            className="flex items-center gap-4"
           >
-            <h1 className="font-serif text-3xl font-bold mb-2">Tentang Kami</h1>
-            <p className="text-emerald-100">
-              Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah
-            </p>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_janazahkit/artifacts/t96odd0e_image.png" 
+              alt="Darul Aisyah Logo" 
+              className="h-16 w-auto"
+            />
+            <div>
+              <h1 className="font-serif text-3xl font-bold mb-2">Tentang Kami</h1>
+              <p className="text-emerald-100">
+                Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah
+              </p>
+            </div>
           </motion.div>
         </div>
       </div>
