@@ -455,7 +455,7 @@ async def seed_database():
                 "address": "Jalan Loke Yew, Kuala Lumpur",
                 "latitude": 3.1340,
                 "longitude": 101.7130,
-                "phone": null,
+                "phone": None,
                 "created_at": datetime.now(timezone.utc).isoformat()
             },
             {
@@ -465,7 +465,7 @@ async def seed_database():
                 "address": "Sungai Besi, Kuala Lumpur",
                 "latitude": 3.0738,
                 "longitude": 101.7002,
-                "phone": null,
+                "phone": None,
                 "created_at": datetime.now(timezone.utc).isoformat()
             }
         ]
