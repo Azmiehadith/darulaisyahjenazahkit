@@ -1,0 +1,229 @@
+═══════════════════════════════════════════════════════════════
+    DARUL AISYAH JENAZAH KIT - DEPLOYMENT CHECKLIST
+           (Print & tick bila siap!)
+═══════════════════════════════════════════════════════════════
+
+📅 Date Started: ___________________
+⏰ Time Started: ___________________
+
+═══════════════════════════════════════════════════════════════
+PHASE 1: CREATE ACCOUNTS (5 minutes)
+═══════════════════════════════════════════════════════════════
+
+GitHub (https://github.com/signup)
+└─ [ ] Account created
+└─ [ ] Email verified
+└─ [ ] Username: _________________________________
+
+Vercel (https://vercel.com/signup)  
+└─ [ ] Connected with GitHub
+└─ [ ] Dashboard accessible
+
+Render (https://render.com/register)
+└─ [ ] Connected with GitHub
+└─ [ ] Dashboard accessible
+
+MongoDB Atlas (https://mongodb.com/cloud/atlas/register)
+└─ [ ] Account created
+└─ [ ] Email verified
+└─ [ ] Dashboard accessible
+
+═══════════════════════════════════════════════════════════════
+PHASE 2: MONGODB SETUP (5 minutes)
+═══════════════════════════════════════════════════════════════
+
+Cluster Creation
+└─ [ ] Created FREE cluster
+└─ [ ] Region: Singapore
+└─ [ ] Cluster name: _________________________________
+
+Database User
+└─ [ ] Username: _________________________________
+└─ [ ] Password: _________________________________ (SAVE!)
+
+Network Access
+└─ [ ] Added IP: 0.0.0.0/0 (Allow from anywhere)
+
+Connection String
+└─ [ ] Copied connection string
+└─ [ ] Password replaced in string
+└─ [ ] String saved in notepad/file
+
+Connection String:
+mongodb+srv://_______________________________________________
+____________________________________________________________
+
+═══════════════════════════════════════════════════════════════
+PHASE 3: GITHUB REPOSITORY (3 minutes)
+═══════════════════════════════════════════════════════════════
+
+Repository Creation
+└─ [ ] Created repo: darulaisyahjenazahkit
+└─ [ ] Set to Public
+└─ [ ] Repository URL: 
+      https://github.com/_________/darulaisyahjenazahkit
+
+Code Push
+└─ [ ] Installed GitHub Desktop (or use terminal)
+└─ [ ] Added /app folder
+└─ [ ] Committed changes
+└─ [ ] Pushed to GitHub
+└─ [ ] Verified code visible on GitHub
+
+═══════════════════════════════════════════════════════════════
+PHASE 4: BACKEND DEPLOYMENT - RENDER (5 minutes)
+═══════════════════════════════════════════════════════════════
+
+Web Service Creation
+└─ [ ] Connected GitHub account
+└─ [ ] Selected repo: darulaisyahjenazahkit
+└─ [ ] Name: darulaisyahjenazahkit-backend
+└─ [ ] Region: Singapore
+└─ [ ] Root Directory: backend
+└─ [ ] Build Command: pip install -r requirements.txt
+└─ [ ] Start Command: uvicorn server:app --host 0.0.0.0 --port $PORT
+└─ [ ] Instance: Free
+
+Environment Variables Added
+└─ [ ] MONGO_URL = [connection string]
+└─ [ ] DB_NAME = darulaisyahjenazahkit
+└─ [ ] CORS_ORIGINS = *
+└─ [ ] EMERGENT_LLM_KEY = sk-emergent-2A0A52cD27495Bc03B
+
+Deployment
+└─ [ ] Clicked "Create Web Service"
+└─ [ ] Wait for deployment (5-10 min)
+└─ [ ] Status: Live ✓
+└─ [ ] Backend URL: 
+      https://___________________________________________
+
+Database Seeding
+└─ [ ] Visited: [backend-url]/api/seed
+└─ [ ] Got success message
+└─ [ ] Database populated with data
+
+═══════════════════════════════════════════════════════════════
+PHASE 5: FRONTEND DEPLOYMENT - VERCEL (5 minutes)
+═══════════════════════════════════════════════════════════════
+
+Update Frontend Environment
+└─ [ ] Edited /app/frontend/.env
+└─ [ ] Set REACT_APP_BACKEND_URL to backend URL
+└─ [ ] Committed changes
+└─ [ ] Pushed to GitHub
+
+Project Import
+└─ [ ] Logged into Vercel
+└─ [ ] Clicked "Add New" → "Project"
+└─ [ ] Imported from GitHub
+└─ [ ] Selected: darulaisyahjenazahkit
+
+Project Configuration
+└─ [ ] Framework: Create React App
+└─ [ ] Root Directory: frontend
+└─ [ ] Build Command: yarn build
+└─ [ ] Output Directory: build
+
+Environment Variable
+└─ [ ] Added: REACT_APP_BACKEND_URL
+└─ [ ] Value: [backend URL from Render]
+
+Deployment
+└─ [ ] Clicked "Deploy"
+└─ [ ] Wait for deployment (2-5 min)
+└─ [ ] Status: Ready ✓
+└─ [ ] Frontend URL:
+      https://darulaisyahjenazahkit.vercel.app
+
+═══════════════════════════════════════════════════════════════
+PHASE 6: TESTING (2 minutes)
+═══════════════════════════════════════════════════════════════
+
+Desktop Testing
+└─ [ ] Opened frontend URL in browser
+└─ [ ] Homepage loads correctly
+└─ [ ] Logo appears
+└─ [ ] Can navigate to dashboard
+└─ [ ] Backend connection working
+
+Mobile Testing (Android)
+└─ [ ] Opened frontend URL in Chrome
+└─ [ ] Application loads
+└─ [ ] Can view panduan
+└─ [ ] Can use kalkulator
+└─ [ ] AI Chatbot works
+└─ [ ] All features functional
+
+Mobile Installation
+└─ [ ] Menu (⋮) → "Add to Home screen"
+└─ [ ] Named: "Darul Aisyah Jenazah Kit"
+└─ [ ] Icon appears on home screen
+└─ [ ] Opens like native app
+
+═══════════════════════════════════════════════════════════════
+DEPLOYMENT COMPLETE! 🎉
+═══════════════════════════════════════════════════════════════
+
+📅 Date Completed: ___________________
+⏰ Time Completed: ___________________
+⏱️ Total Time Taken: _______________ minutes
+
+🌐 PRODUCTION URLS:
+
+Frontend (Vercel):
+https://darulaisyahjenazahkit.vercel.app
+
+Backend (Render):
+https://___________________________________________
+
+Database (MongoDB Atlas):
+Cluster: ___________________________________________
+
+═══════════════════════════════════════════════════════════════
+IMPORTANT NOTES
+═══════════════════════════════════════════════════════════════
+
+💰 Monthly Cost: RM 0 (100% FREE!)
+
+⚠️ Free Tier Limitations:
+- Backend sleeps after 15 min idle
+- First request after sleep: 30-60 sec cold start
+- MongoDB: 512MB storage limit
+
+📈 Upgrade Options (Optional):
+- Render Pro: USD 7/month (always-on backend)
+- MongoDB M10: USD 9/month (2GB storage)
+
+🔄 Updates:
+- Push changes to GitHub
+- Auto-deploys to Vercel & Render
+- Wait 5-10 minutes for changes to go live
+
+📱 Sharing:
+Share this URL: https://darulaisyahjenazahkit.vercel.app
+Or create QR code for easy access
+
+═══════════════════════════════════════════════════════════════
+CONTACT INFORMATION
+═══════════════════════════════════════════════════════════════
+
+Organization:
+Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah
+
+Developer:
+Encik Azmi Hadith (Pengerusi)
+
+Address:
+No 07 Kampung Tanjung Aru Lama
+88100 Kota Kinabalu, Sabah
+
+Phone:
+010-935 1415
+014-911 1415
+
+═══════════════════════════════════════════════════════════════
+
+🎊 TAHNIAH! APLIKASI ANDA SUDAH LIVE DAN BOLEH DIAKSES 
+    DARI MANA-MANA DI DUNIA! 🌍
+
+═══════════════════════════════════════════════════════════════
