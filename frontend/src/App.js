@@ -8,6 +8,7 @@ import LocationFinder from '@/pages/LocationFinder';
 import Chatbot from '@/pages/Chatbot';
 import QiblaCompass from '@/pages/QiblaCompass';
 import Prayers from '@/pages/Prayers';
+import About from '@/pages/About';
 
 function App() {
   return (
