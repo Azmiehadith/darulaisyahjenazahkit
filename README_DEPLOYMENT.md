@@ -76,7 +76,7 @@
 
 1. **Buat Repository Baru di GitHub:**
    - Pergi ke: https://github.com/new
-   - Repository name: `jenazahkusunnah`
+   - Repository name: `darulaisyahjenazahkit`
    - Description: "Aplikasi Pengurusan Jenazah Islam"
    - Pilih **Public**
    - Klik "Create repository"
@@ -92,7 +92,7 @@
    git commit -m "Initial commit - Darul Aisyah Jenazah Kit"
 
    # Link ke GitHub (ganti USERNAME dengan username GitHub anda)
-   git remote add origin https://github.com/USERNAME/jenazahkusunnah.git
+   git remote add origin https://github.com/USERNAME/darulaisyahjenazahkit.git
    git branch -M main
    git push -u origin main
    ```
@@ -114,11 +114,11 @@
 2. **Buat Web Service Baru:**
    - Klik "New +" → "Web Service"
    - Connect GitHub account
-   - Pilih repository: `jenazahkusunnah`
+   - Pilih repository: `darulaisyahjenazahkit`
    - Klik "Connect"
 
 3. **Configure Service:**
-   - **Name**: `jenazahkusunnah-backend`
+   - **Name**: `darulaisyahjenazahkit-backend`
    - **Region**: Singapore
    - **Branch**: main
    - **Root Directory**: `backend`
@@ -134,7 +134,7 @@
    Tambah yang berikut:
    ```
    MONGO_URL = mongodb+srv://jenazah_admin:PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
-   DB_NAME = jenazahkusunnah
+   DB_NAME = darulaisyahjenazahkit
    CORS_ORIGINS = *
    EMERGENT_LLM_KEY = sk-emergent-2A0A52cD27495Bc03B
    ```
@@ -144,16 +144,16 @@
 5. **Deploy:**
    - Klik "Create Web Service"
    - Tunggu 5-10 minit untuk deployment
-   - Selepas siap, anda akan dapat URL: `https://jenazahkusunnah-backend.onrender.com`
+   - Selepas siap, anda akan dapat URL: `https://darulaisyahjenazahkit-backend.onrender.com`
    - **SIMPAN URL INI!**
 
 6. **Test Backend:**
-   - Buka: `https://jenazahkusunnah-backend.onrender.com/api/`
+   - Buka: `https://darulaisyahjenazahkit-backend.onrender.com/api/`
    - Patut dapat response JSON
 
 7. **Seed Database:**
    ```bash
-   curl -X POST https://jenazahkusunnah-backend.onrender.com/api/seed
+   curl -X POST https://darulaisyahjenazahkit-backend.onrender.com/api/seed
    ```
 
 ---
@@ -164,7 +164,7 @@
    
    Edit `/app/frontend/.env`:
    ```
-   REACT_APP_BACKEND_URL=https://jenazahkusunnah-backend.onrender.com
+   REACT_APP_BACKEND_URL=https://darulaisyahjenazahkit-backend.onrender.com
    ```
    
    **Gantikan dengan URL backend dari Render!**
@@ -181,7 +181,7 @@
 4. **Import Project:**
    - Klik "Add New" → "Project"
    - Import dari GitHub
-   - Pilih repository: `jenazahkusunnah`
+   - Pilih repository: `darulaisyahjenazahkit`
    - Klik "Import"
 
 5. **Configure Project:**
@@ -195,21 +195,21 @@
    
    Tambah:
    ```
-   REACT_APP_BACKEND_URL = https://jenazahkusunnah-backend.onrender.com
+   REACT_APP_BACKEND_URL = https://darulaisyahjenazahkit-backend.onrender.com
    ```
 
 7. **Deploy:**
    - Klik "Deploy"
    - Tunggu 2-5 minit
-   - Selepas siap, dapat URL: `https://jenazahkusunnah.vercel.app`
+   - Selepas siap, dapat URL: `https://darulaisyahjenazahkit.vercel.app`
 
 ---
 
 ## 🎉 SIAP! APLIKASI SUDAH LIVE!
 
 **URL Production:**
-- Frontend: `https://jenazahkusunnah.vercel.app`
-- Backend: `https://jenazahkusunnah-backend.onrender.com`
+- Frontend: `https://darulaisyahjenazahkit.vercel.app`
+- Backend: `https://darulaisyahjenazahkit-backend.onrender.com`
 
 **Test di telefon Android:**
 1. Buka browser (Chrome/Firefox)
@@ -221,7 +221,7 @@
 
 ## 🔧 CUSTOM DOMAIN (OPTIONAL)
 
-### Jika nak domain sendiri (jenazahkusunnah.com):
+### Jika nak domain sendiri (darulaisyahjenazahkit.com):
 
 1. **Beli Domain:**
    - Exabytes.my (RM30-50/tahun)
@@ -229,7 +229,7 @@
 
 2. **Link Domain ke Vercel:**
    - Vercel Dashboard → Project Settings → Domains
-   - Add domain: `jenazahkusunnah.com`
+   - Add domain: `darulaisyahjenazahkit.com`
    - Update DNS records (Vercel akan bagi instructions)
 
 ---

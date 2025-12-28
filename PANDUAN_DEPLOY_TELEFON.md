@@ -103,7 +103,7 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
 
 4. **Publish:**
    - Klik "Publish repository"
-   - Name: `jenazahkusunnah`
+   - Name: `darulaisyahjenazahkit`
    - Uncheck "Keep this code private"
    - Klik "Publish Repository"
 
@@ -118,10 +118,10 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
 2. **New Web Service:**
    - Klik "New +" → "Web Service"
    - Connect GitHub
-   - Pilih repo: `jenazahkusunnah`
+   - Pilih repo: `darulaisyahjenazahkit`
 
 3. **Configure:**
-   - Name: `jenazahkusunnah-backend`
+   - Name: `darulaisyahjenazahkit-backend`
    - Region: Singapore
    - Branch: main
    - Root Directory: `backend`
@@ -137,25 +137,25 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
    | Key | Value |
    |-----|-------|
    | MONGO_URL | (paste connection string dari Step 2) |
-   | DB_NAME | jenazahkusunnah |
+   | DB_NAME | darulaisyahjenazahkit |
    | CORS_ORIGINS | * |
    | EMERGENT_LLM_KEY | sk-emergent-2A0A52cD27495Bc03B |
 
 5. **Create Web Service**
    - Tunggu 5-10 minit
-   - Dapat URL: `https://jenazahkusunnah-backend.onrender.com`
+   - Dapat URL: `https://darulaisyahjenazahkit-backend.onrender.com`
    - **COPY URL INI!**
 
 6. **Seed Database:**
    
    Buka browser, masuk:
    ```
-   https://jenazahkusunnah-backend.onrender.com/api/seed
+   https://darulaisyahjenazahkit-backend.onrender.com/api/seed
    ```
    
    Atau guna terminal:
    ```bash
-   curl -X POST https://jenazahkusunnah-backend.onrender.com/api/seed
+   curl -X POST https://darulaisyahjenazahkit-backend.onrender.com/api/seed
    ```
 
 ---
@@ -168,7 +168,7 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
    
    Gantikan dengan:
    ```
-   REACT_APP_BACKEND_URL=https://jenazahkusunnah-backend.onrender.com
+   REACT_APP_BACKEND_URL=https://darulaisyahjenazahkit-backend.onrender.com
    ```
    
    (Guna URL dari Step 4!)
@@ -184,7 +184,7 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
 4. **Import Project:**
    - "Add New" → "Project"
    - Import dari GitHub
-   - Pilih: `jenazahkusunnah`
+   - Pilih: `darulaisyahjenazahkit`
 
 5. **Configure:**
    - Framework: Create React App
@@ -196,12 +196,12 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
    
    Add:
    ```
-   REACT_APP_BACKEND_URL = https://jenazahkusunnah-backend.onrender.com
+   REACT_APP_BACKEND_URL = https://darulaisyahjenazahkit-backend.onrender.com
    ```
 
 7. **Deploy!**
    - Tunggu 2-5 minit
-   - Dapat URL: `https://jenazahkusunnah.vercel.app`
+   - Dapat URL: `https://darulaisyahjenazahkit.vercel.app`
 
 ---
 
@@ -209,7 +209,7 @@ Saya dah sediakan **3 CARA MUDAH** untuk deploy **100% PERCUMA**:
 
 **URL Production:**
 ```
-https://jenazahkusunnah.vercel.app
+https://darulaisyahjenazahkit.vercel.app
 ```
 
 **Cara test:**

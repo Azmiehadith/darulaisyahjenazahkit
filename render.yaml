@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: jenazahkusunnah-backend
+    name: darulaisyahjenazahkit-backend
     env: python
     region: singapore
     plan: free
@@ -12,13 +12,13 @@ services:
       - key: MONGO_URL
         sync: false
       - key: DB_NAME
-        value: jenazahkusunnah
+        value: darulaisyahjenazahkit
       - key: CORS_ORIGINS
         value: "*"
       - key: EMERGENT_LLM_KEY
         sync: false
 
 databases:
-  - name: jenazahkusunnah-mongodb
+  - name: darulaisyahjenazahkit-mongodb
     plan: free
     region: singapore
