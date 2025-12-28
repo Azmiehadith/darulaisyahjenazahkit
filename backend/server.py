@@ -364,14 +364,38 @@ async def create_prayer(prayer_input: PrayerCreate):
 async def seed_comprehensive_database():
     """Seed database with comprehensive data including mazhab comparisons"""
     try:
+        from seed_data import get_comprehensive_guides, get_comprehensive_prayers, get_malaysia_locations
+        
         # Clear existing data
         await db.guides.delete_many({})
         await db.locations.delete_many({})
         await db.prayers.delete_many({})
         
-        # Comprehensive guides with mazhab comparisons
-        guides_data = [
-            # Sebelum Kematian
+        # Get comprehensive data
+        guides_data = get_comprehensive_guides()
+        prayers_data = get_comprehensive_prayers()
+        locations_data = get_malaysia_locations()
+        
+        # Insert data
+        await db.guides.insert_many(guides_data)
+        await db.prayers.insert_many(prayers_data)
+        await db.locations.insert_many(locations_data)
+        
+        return {
+            "message": "Database seeded with comprehensive data successfully",
+            "guides": len(guides_data),
+            "prayers": len(prayers_data),
+            "locations": len(locations_data)
+        }
+    
+    except Exception as e:
+        logging.error(f"Seed error: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@api_router.post("/seed")
+async def seed_database():
+    """Quick seed for basic testing"""
+    return await seed_comprehensive_database()
             {
                 "id": str(uuid.uuid4()),
                 "title": "Tanda-Tanda Hampir Meninggal",
