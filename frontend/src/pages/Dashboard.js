@@ -145,6 +145,45 @@ const Dashboard = () => {
             </div>
           </div>
         </motion.div>
+
+        {/* Contact Info */}
+        <motion.div 
+          className="mt-6 bg-emerald-50 rounded-2xl p-6 border border-emerald-200"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.9 }}
+        >
+          <div className="flex items-start justify-between">
+            <div>
+              <h3 className="font-semibold text-gray-900 mb-2">Perlukan Bantuan Pengurusan Jenazah?</h3>
+              <p className="text-sm text-gray-700 mb-3">
+                Khairat Kematian Dan Pengurusan Jenazah Darul Aisyah
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <a 
+                  href="tel:0109351415" 
+                  className="px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors text-sm font-medium"
+                >
+                  📞 010-935 1415
+                </a>
+                <a 
+                  href="tel:0149111415" 
+                  className="px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors text-sm font-medium"
+                >
+                  📞 014-911 1415
+                </a>
+              </div>
+            </div>
+          </div>
+          <div className="mt-4 pt-4 border-t border-emerald-200">
+            <button
+              onClick={() => navigate('/tentang')}
+              className="text-sm text-primary hover:text-primary/80 font-medium"
+            >
+              Maklumat Lanjut →
+            </button>
+          </div>
+        </motion.div>
       </div>
 
       <BottomNav />
