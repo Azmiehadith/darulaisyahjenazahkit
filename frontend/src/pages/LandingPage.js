@@ -215,7 +215,7 @@ const LandingPage = () => {
                   alt="Darul Aisyah Logo" 
                   className="h-12 w-auto"
                 />
-                <h3 className="text-white font-serif text-lg">JenazahkuSunnah</h3>
+                <h3 className="text-white font-serif text-lg">Darul Aisyah Jenazah Kit</h3>
               </div>
               <p className="text-sm leading-relaxed">
                 Panduan lengkap pengurusan jenazah mengikut Al-Quran, Hadis, Ijmak Ulama & Qiyas dengan perbandingan 4 mazhab.
